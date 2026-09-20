@@ -12,17 +12,17 @@
   },
 
   "ads": {
-    "enabled": false,
+    "enabled": true,
 
-    "banner_enabled": false,
-    "native_enabled": false,
-    "interstitial_enabled": false,
-    "app_open_enabled": false,
+    "banner_enabled": true,
+    "native_enabled": true,
+    "interstitial_enabled": true,
+    "app_open_enabled": true,
 
-    "banner_id_android": "ca-app-pub-xx/9214589741",
-    "native_id_android": "ca-app-pub-xx/2247696110",
-    "interstitial_id_android": "ca-app-pub-xx/1033173712",
-    "app_open_id_android": "ca-app-pub-xx/9257395921",
+    "banner_id_android": "ca-app-pub-7700910344505451/2112533683",
+    "native_id_android": "ca-app-pub-7700910344505451/2971153933",
+    "interstitial_id_android": "ca-app-pub-7700910344505451/4284235602",
+    "app_open_id_android": "ca-app-pub-7700910344505451/8276460663",
     
     "interstitial_interval": 3
   }
