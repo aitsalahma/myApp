@@ -5,9 +5,9 @@
     "enabled": true,
     "latest_version_code": 1,
     "min_supported_version_code": 1,
-    "force": true,
+    "force": false,
     "title": "Update available",
-    "message": "A new version of Sejda is available. Please update to continue using the latest features.",
+    "message": "A new version of AdoPDF is available. Please update to get the latest features.",
     "store_url": "https://play.google.com/store/apps/details?id=com.sejda.pdf.tools.editpdf"
   },
 
@@ -19,11 +19,11 @@
     "interstitial_enabled": true,
     "app_open_enabled": true,
 
-    "banner_id_android": "ca-app-pub-7700910344505452/2112533683",
-    "native_id_android": "ca-app-pub-7700910344505452/2971153933",
-    "interstitial_id_android": "ca-app-pub-7700910344505452/4284235602",
-    "app_open_id_android": "ca-app-pub-7700910344505452/8276460663",
-    
+    "banner_id_android": "ca-app-pub-7700910344505451/XXXXXXXXXX",
+    "native_id_android": "ca-app-pub-7700910344505451/XXXXXXXXXX",
+    "interstitial_id_android": "ca-app-pub-7700910344505451/XXXXXXXXXX",
+    "app_open_id_android": "ca-app-pub-7700910344505451/XXXXXXXXXX",
+
     "interstitial_interval": 3
   }
 }
